@@ -336,11 +336,7 @@ img{
     object-fit: cover;
   }
   
-  ul.slider li:first-child {
-      opacity: 1; 
-  }
-  
-  ul.slider li:target {
+  ul.slider li.active-slide {
       opacity: 1; 
   }
   
